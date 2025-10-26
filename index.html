@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>this is a test</title>
+        <style>
+      body {
+        background-color: coral;
+      }
+        </style>
+  </head>
+  <body>
+    <button id="countButton">hi im a button</button>
+    <h1>clicks: <span id="clickCount">0</span></h1>
+
+    <script>
+      let count = 0;
+      const button = document.getElementById('countButton');
+      const display = document.getElementById('clickCount');
+      button.onclick = function() {
+        count++;
+        display.textContent = count;
+      }
+        </script>
+  </body>
+</html>
